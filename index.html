@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHMAX Informática</title>
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="container">
+            <h1>TECHMAX Informática</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#products">Produtos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Tecnologia que conecta você ao futuro</h2>
+                    <p>Computadores gamer, notebooks, periféricos e montagem profissional.</p>
+                    <a href="#products" class="btn">Ver Produtos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about">
+        <div class="container about-container">
+            <img class="store-front" src="./imagens/loja.png" alt="Loja TECHMAX">
+
+            <div>
+                <h2>Sobre a Loja</h2>
+                <p>A TECHMAX Informática nasceu com o objetivo de entregar tecnologia de alta performance.</p>
+                <p>Trabalhamos com PCs gamer, notebooks e periféricos RGB.</p>
+
+                <ul class="brands-list">
+                    <li>
+                        <a href="https://www.intel.com" target="_blank">
+                            <img src="./imagens/intel.png" alt="Intel">
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.nvidia.com" target="_blank">
+                            <img src="./imagens/nvidia.png" alt="Nvidia">
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.amd.com" target="_blank">
+                            <img src="./imagens/amd.png" alt="AMD">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section id="products">
+        <div class="container">
+            <h2>Produtos em Destaque</h2>
+
+            <div class="products-grid">
+
+                <div class="card">
+                    <img src="./imagens/pcgame.png" alt="PC Gamer">
+                    <h3>PC Gamer RGB</h3>
+
+                    <p>Alto desempenho para jogos e streaming.</p>
+
+                    <ul class="specs">
+                        <li>CPU: Intel i5 13400F / Ryzen 5 5600</li>
+                        <li>GPU: RTX 4060 8GB</li>
+                        <li>RAM: 16GB DDR4</li>
+                        <li>SSD: 1TB NVMe</li>
+                        <li>Fonte: 650W</li>
+                    </ul>
+
+                    <div class="card-actions">
+                        <a href="https://www.paypal.com/paypalme/techmax/1200" target="_blank" class="btn">
+                            Comprar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./imagens/notebook1.png" alt="Notebook">
+                    <h3>Notebook Profissional</h3>
+
+                    <p>Performance e mobilidade para o dia a dia.</p>
+
+                    <ul class="specs">
+                        <li>CPU: Intel Core i7 12500H</li>
+                        <li>Tela: 15.6" Full HD 144Hz</li>
+                        <li>RAM: 16GB DDR4</li>
+                        <li>SSD: 512GB NVMe</li>
+                        <li>GPU: RTX 3050</li>
+                    </ul>
+
+                    <div class="card-actions">
+                        <a href="https://www.paypal.com/paypalme/techmax/900" target="_blank" class="btn">
+                            Comprar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./imagens/perifericos.png" alt="Periféricos">
+                    <h3>Kit Periféricos RGB</h3>
+
+                    <p>Teclados, mouse gamer e headset.</p>
+
+                    <ul class="specs">
+                        <li>Teclado Mecânico RGB</li>
+                        <li>Mouse 8000 DPI</li>
+                        <li>Headset 7.1 Surround</li>
+                    </ul>
+
+                    <div class="card-actions">
+                        <a href="https://www.paypal.com/paypalme/techmax/150" target="_blank" class="btn">
+                            Comprar
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contato</h2>
+
+            <div class="contact-methods">
+
+                <div>
+                    <h3>Fale Conosco</h3>
+                    <form id="contact-form">
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                        <input type="tel" id="telefone" placeholder="Seu telefone">
+                        <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h3>Redes Sociais</h3>
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Instagram">
+                                <img src="./imagens/instagram.png" alt="Instagram">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Facebook">
+                                <img src="./imagens/facebook.png" alt="Facebook">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com//" target="_blank" rel="noopener noreferrer"
+                                aria-label="YouTube">
+                                <img src="./imagens/youtube.png" alt="YouTube">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Endereço</h3>
+                    <p>
+                        Av: Cidade de Guimarães nº 404,<br>
+                        Vila do Conde - Portugal
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <div class="container">
+            <p>&copy; TechMax Informática - Todos os direitos reservados - 2026</p>
+        </div>
+    </footer>
+
+
+<!-- ================= EMAILJS ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        emailjs.init("zi0J-qp_6x3u5PrU-");
+
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const data = {
+                nome: document.getElementById("nome").value,
+                email: document.getElementById("email").value,
+                telefone: document.getElementById("telefone").value,
+                mensagem: document.getElementById("mensagem").value
+            };
+
+            console.log("DADOS ENVIADOS:", data);
+
+            emailjs.send("service_6sjodtw", "template_spriwlk", data)
+                .then(() => {
+                    alert("Mensagem enviada com sucesso!");
+                    document.getElementById("contact-form").reset();
+                })
+                .catch((error) => {
+                    console.log(error);
+                    alert("Erro ao enviar mensagem.");
+                });
+        });
+    </script>
+
+</body>
+
+</html>
